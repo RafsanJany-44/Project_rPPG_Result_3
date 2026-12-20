@@ -1,0 +1,42 @@
+================================================================================
+EVALUATION CONFIGURATION
+================================================================================
+
+Protocol:      PRISM Protocol  (key='prism')
+Checkpoint:    /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/ARCH/Intra/Result_ABW_B3_SE_UBFC-Trained_Intra-Eval-30-12-numeric_SEED-123/b1_6wa_b2_raw_b3_mi__SE/best_loss_model.pt
+Manifest:      /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/manifest_UBFC_intra_30-12_numeric_raw.csv
+Window:        10.0s
+Stride:        10.0s
+Aggregation:   window
+FFT nfft:      16384  (None = signal length)
+Bandpass:      0.75-2.5 Hz, order 2
+Note:          protocol-only evaluation (no dual-band harmonic check)
+HR range:      45.0-150.0 BPM (GT max 150.0)
+Hann taper:    False
+G_SNR thresh:  1.7
+
+================================================================================
+SPLIT-WISE SUMMARY
+================================================================================
+
+Split: val
+  N=12
+  Model: HR MAE=1.010 BPM | Pearson=0.662
+  CHROM: HR MAE=0.690 BPM | Pearson=0.652
+
+================================================================================
+EXTENDED METRICS (MAE / RMSE / SD / Acc@5BPM)
+================================================================================
+
+Split: val
+  Model: MAE=1.010  RMSE=1.612  SD=1.257  Acc@5=100.0%
+  CHROM: MAE=0.690  RMSE=1.297  SD=1.098  Acc@5=100.0%
+
+================================================================================
+DATASET + SPLIT SUMMARY
+================================================================================
+
+Dataset=UBFC | Split=val | N=12
+  Model: HR MAE=1.010 | Pearson=0.662
+  CHROM: HR MAE=0.690 | Pearson=0.652
+
