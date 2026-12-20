@@ -1,0 +1,42 @@
+================================================================================
+EVALUATION CONFIGURATION
+================================================================================
+
+Protocol:      rPPG-Toolbox Protocol  (key='toolbox')
+Checkpoint:    /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/ARCH/Intra/Result_ABW_B3_SE_PURE-Trained_Intra-Eval-60-40_SEED-789/three_branch_mi_adaptive_branch_weight_b1_6wa/best_loss_model.pt
+Manifest:      /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/PURE_RAW/manifest_PURE_intra_60-40_raw.csv
+Window:        10.0s
+Stride:        10.0s
+Aggregation:   video
+FFT nfft:      16384  (None = signal length)
+Bandpass:      0.75-2.5 Hz, order 2
+Note:          protocol-only evaluation (no dual-band harmonic check)
+HR range:      45.0-150.0 BPM (GT max 150.0)
+Hann taper:    False
+G_SNR thresh:  1.7
+
+================================================================================
+SPLIT-WISE SUMMARY
+================================================================================
+
+Split: val
+  N=24
+  Model: HR MAE=0.481 BPM | Pearson=0.752
+  CHROM: HR MAE=0.709 BPM | Pearson=0.669
+
+================================================================================
+EXTENDED METRICS (MAE / RMSE / SD / Acc@5BPM)
+================================================================================
+
+Split: val
+  Model: MAE=0.481  RMSE=1.852  SD=1.789  Acc@5=95.8%
+  CHROM: MAE=0.709  RMSE=2.225  SD=2.109  Acc@5=95.8%
+
+================================================================================
+DATASET + SPLIT SUMMARY
+================================================================================
+
+Dataset=PURE | Split=val | N=24
+  Model: HR MAE=0.481 | Pearson=0.752
+  CHROM: HR MAE=0.709 | Pearson=0.669
+
