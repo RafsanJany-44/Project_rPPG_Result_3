@@ -1,0 +1,42 @@
+================================================================================
+EVALUATION CONFIGURATION
+================================================================================
+
+Protocol:      rPPG-Toolbox Protocol  (key='toolbox')
+Checkpoint:    /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/ARCH/Intra/Result_ABW_B3_SE_UBFC-Trained_Intra-Eval-30-12-numeric_SEED-567/MiUNet/last_model.pt
+Manifest:      /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/manifest_UBFC_intra_30-12_numeric_raw.csv
+Window:        10.0s
+Stride:        10.0s
+Aggregation:   video
+FFT nfft:      16384  (None = signal length)
+Bandpass:      0.75-2.5 Hz, order 2
+Note:          protocol-only evaluation (no dual-band harmonic check)
+HR range:      45.0-150.0 BPM (GT max 150.0)
+Hann taper:    False
+G_SNR thresh:  1.7
+
+================================================================================
+SPLIT-WISE SUMMARY
+================================================================================
+
+Split: val
+  N=12
+  Model: HR MAE=0.185 BPM | Pearson=0.765
+  CHROM: HR MAE=0.930 BPM | Pearson=0.631
+
+================================================================================
+EXTENDED METRICS (MAE / RMSE / SD / Acc@5BPM)
+================================================================================
+
+Split: val
+  Model: MAE=0.185  RMSE=0.503  SD=0.468  Acc@5=100.0%
+  CHROM: MAE=0.930  RMSE=2.096  SD=1.879  Acc@5=91.7%
+
+================================================================================
+DATASET + SPLIT SUMMARY
+================================================================================
+
+Dataset=UBFC | Split=val | N=12
+  Model: HR MAE=0.185 | Pearson=0.765
+  CHROM: HR MAE=0.930 | Pearson=0.631
+
