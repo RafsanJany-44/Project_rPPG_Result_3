@@ -1,0 +1,13 @@
+seq,n_windows,pred_gt_hr_mae,chrom_gt_hr_mae,pred_gt_pearson,chrom_gt_pearson,fs,error,dataset,split,subject_id,path,resolved_path
+'vid_38,1,0.0,0.0,0.7566335958491778,0.6953425557391556,29.91989,,UBFC,val,vid_38,Dataset/3_ROI/UBFC_RAW/vid_38.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_38.npz
+'vid_39,1,0.0,0.0,0.7881294365883813,0.6146050248101249,29.690991,,UBFC,val,vid_39,Dataset/3_ROI/UBFC_RAW/vid_39.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_39.npz
+'vid_40,1,0.0,0.0,0.8225041769005859,0.6827399524753477,29.81839,,UBFC,val,vid_40,Dataset/3_ROI/UBFC_RAW/vid_40.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_40.npz
+'vid_41,1,0.0,0.21793480957029487,0.6955582284779662,0.5214935311585286,29.755366,,UBFC,val,vid_41,Dataset/3_ROI/UBFC_RAW/vid_41.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_41.npz
+'vid_42,1,0.10967288452148694,0.10967288452148694,0.7383400596270696,0.7588643779134938,29.948009,,UBFC,val,vid_42,Dataset/3_ROI/UBFC_RAW/vid_42.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_42.npz
+'vid_43,1,0.42981670898437585,4.513075444335939,0.761851424203375,0.6294057621030542,29.342154,,UBFC,val,vid_43,Dataset/3_ROI/UBFC_RAW/vid_43.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_43.npz
+'vid_44,1,0.0,0.10834766967774101,0.829587657690386,0.652149464384347,29.586137,,UBFC,val,vid_44,Dataset/3_ROI/UBFC_RAW/vid_44.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_44.npz
+'vid_45,1,0.0,0.0,0.7781857616068141,0.6618288543955193,29.950633,,UBFC,val,vid_45,Dataset/3_ROI/UBFC_RAW/vid_45.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_45.npz
+'vid_46,1,0.0,0.21420142089843353,0.8012284945643064,0.5544563316610599,29.245634,,UBFC,val,vid_46,Dataset/3_ROI/UBFC_RAW/vid_46.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_46.npz
+'vid_47,1,0.0,5.672862875976563,0.7857993662189906,0.6384810093213772,29.789803,,UBFC,val,vid_47,Dataset/3_ROI/UBFC_RAW/vid_47.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_47.npz
+'vid_48,1,0.2107046191406141,0.2107046191406141,0.7152205331639534,0.5427486852431793,28.768204,,UBFC,val,vid_48,Dataset/3_ROI/UBFC_RAW/vid_48.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_48.npz
+'vid_49,1,0.0,0.10905336181639314,0.745136401222569,0.6175356462320772,29.778838,,UBFC,val,vid_49,Dataset/3_ROI/UBFC_RAW/vid_49.npz,/media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/vid_49.npz
