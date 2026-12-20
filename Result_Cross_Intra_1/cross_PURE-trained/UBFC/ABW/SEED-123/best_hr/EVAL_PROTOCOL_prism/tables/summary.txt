@@ -1,0 +1,42 @@
+================================================================================
+EVALUATION CONFIGURATION
+================================================================================
+
+Protocol:      PRISM Protocol  (key='prism')
+Checkpoint:    /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/ARCH/Cross/Result_ABW_B3_SE_PURE-Trained_Cross-Eval-8020_SEED-123/three_branch_mi_adaptive_branch_weight_b1_6wa/best_hr_model.pt
+Manifest:      /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/manifest_split.csv
+Window:        10.0s
+Stride:        10.0s
+Aggregation:   window
+FFT nfft:      16384  (None = signal length)
+Bandpass:      0.75-2.5 Hz, order 2
+Note:          protocol-only evaluation (no dual-band harmonic check)
+HR range:      45.0-150.0 BPM (GT max 150.0)
+Hann taper:    False
+G_SNR thresh:  1.7
+
+================================================================================
+SPLIT-WISE SUMMARY
+================================================================================
+
+Split: test
+  N=42
+  Model: HR MAE=0.631 BPM | Pearson=0.701
+  CHROM: HR MAE=0.927 BPM | Pearson=0.609
+
+================================================================================
+EXTENDED METRICS (MAE / RMSE / SD / Acc@5BPM)
+================================================================================
+
+Split: test
+  Model: MAE=0.631  RMSE=1.005  SD=0.782  Acc@5=100.0%
+  CHROM: MAE=0.927  RMSE=1.789  SD=1.530  Acc@5=95.2%
+
+================================================================================
+DATASET + SPLIT SUMMARY
+================================================================================
+
+Dataset=UBFC | Split=test | N=42
+  Model: HR MAE=0.631 | Pearson=0.701
+  CHROM: HR MAE=0.927 | Pearson=0.609
+
