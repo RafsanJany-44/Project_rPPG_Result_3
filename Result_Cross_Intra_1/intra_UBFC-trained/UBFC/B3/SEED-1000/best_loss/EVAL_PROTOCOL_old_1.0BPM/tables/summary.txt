@@ -1,0 +1,42 @@
+================================================================================
+EVALUATION CONFIGURATION
+================================================================================
+
+Protocol:      Old Approach  (key='old')
+Checkpoint:    /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/ARCH/Intra/Result_ABW_B3_SE_UBFC-Trained_Intra-Eval-30-12-numeric_SEED-1000/MiUNet/best_loss_model.pt
+Manifest:      /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/manifest_UBFC_intra_30-12_numeric_raw.csv
+Window:        8.0s
+Stride:        1.0s
+Aggregation:   window
+FFT nfft:      1800  (None = signal length)
+Bandpass:      0.67-3.0 Hz, order 3
+Note:          protocol-only evaluation (no dual-band harmonic check)
+HR range:      40.0-180.0 BPM (GT max 150.0)
+Hann taper:    False
+G_SNR thresh:  1.7
+
+================================================================================
+SPLIT-WISE SUMMARY
+================================================================================
+
+Split: val
+  N=12
+  Model: HR MAE=10.693 BPM | Pearson=0.413
+  CHROM: HR MAE=1.311 BPM | Pearson=0.660
+
+================================================================================
+EXTENDED METRICS (MAE / RMSE / SD / Acc@5BPM)
+================================================================================
+
+Split: val
+  Model: MAE=10.693  RMSE=14.697  SD=10.082  Acc@5=25.0%
+  CHROM: MAE=1.311  RMSE=1.862  SD=1.322  Acc@5=91.7%
+
+================================================================================
+DATASET + SPLIT SUMMARY
+================================================================================
+
+Dataset=UBFC | Split=val | N=12
+  Model: HR MAE=10.693 | Pearson=0.413
+  CHROM: HR MAE=1.311 | Pearson=0.660
+
