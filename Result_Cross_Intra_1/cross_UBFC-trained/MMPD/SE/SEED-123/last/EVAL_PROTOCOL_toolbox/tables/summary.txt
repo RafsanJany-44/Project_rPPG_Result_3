@@ -1,0 +1,42 @@
+================================================================================
+EVALUATION CONFIGURATION
+================================================================================
+
+Protocol:      rPPG-Toolbox Protocol  (key='toolbox')
+Checkpoint:    /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/ARCH/Cross/Result_ABW_B3_SE_UBFC-Trained_Cross-Eval-8020-numeric_SEED-123/b1_6wa_b2_raw_b3_mi__SE/last_model.pt
+Manifest:      /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/MMPD_RAW/manifest_split.csv
+Window:        10.0s
+Stride:        10.0s
+Aggregation:   video
+FFT nfft:      16384  (None = signal length)
+Bandpass:      0.75-2.5 Hz, order 2
+Note:          protocol-only evaluation (no dual-band harmonic check)
+HR range:      45.0-150.0 BPM (GT max 150.0)
+Hann taper:    False
+G_SNR thresh:  1.7
+
+================================================================================
+SPLIT-WISE SUMMARY
+================================================================================
+
+Split: test
+  N=660
+  Model: HR MAE=13.813 BPM | Pearson=0.051
+  CHROM: HR MAE=14.782 BPM | Pearson=-0.067
+
+================================================================================
+EXTENDED METRICS (MAE / RMSE / SD / Acc@5BPM)
+================================================================================
+
+Split: test
+  Model: MAE=13.813  RMSE=21.053  SD=15.889  Acc@5=44.5%
+  CHROM: MAE=14.782  RMSE=22.545  SD=17.022  Acc@5=45.6%
+
+================================================================================
+DATASET + SPLIT SUMMARY
+================================================================================
+
+Dataset=MMPD | Split=test | N=660
+  Model: HR MAE=13.813 | Pearson=0.051
+  CHROM: HR MAE=14.782 | Pearson=-0.067
+
