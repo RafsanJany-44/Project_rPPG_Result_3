@@ -1,0 +1,42 @@
+================================================================================
+EVALUATION CONFIGURATION
+================================================================================
+
+Protocol:      rPPG-Toolbox Protocol  (key='toolbox')
+Checkpoint:    /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/ARCH/Cross/Result_ABW_B3_SE_MMPD-Trained_Cross-Eval-8020_SEED-789/MiUNet/best_loss_model.pt
+Manifest:      /media/data/rPPG/Code/GitHub/Project_rPPG_2.0/Dataset/3_ROI/UBFC_RAW/manifest_split.csv
+Window:        10.0s
+Stride:        10.0s
+Aggregation:   video
+FFT nfft:      16384  (None = signal length)
+Bandpass:      0.75-2.5 Hz, order 2
+Note:          protocol-only evaluation (no dual-band harmonic check)
+HR range:      45.0-150.0 BPM (GT max 150.0)
+Hann taper:    False
+G_SNR thresh:  1.7
+
+================================================================================
+SPLIT-WISE SUMMARY
+================================================================================
+
+Split: test
+  N=42
+  Model: HR MAE=1.348 BPM | Pearson=0.068
+  CHROM: HR MAE=1.121 BPM | Pearson=0.586
+
+================================================================================
+EXTENDED METRICS (MAE / RMSE / SD / Acc@5BPM)
+================================================================================
+
+Split: test
+  Model: MAE=1.348  RMSE=3.721  SD=3.468  Acc@5=90.5%
+  CHROM: MAE=1.121  RMSE=2.842  SD=2.612  Acc@5=92.9%
+
+================================================================================
+DATASET + SPLIT SUMMARY
+================================================================================
+
+Dataset=UBFC | Split=test | N=42
+  Model: HR MAE=1.348 | Pearson=0.068
+  CHROM: HR MAE=1.121 | Pearson=0.586
+
